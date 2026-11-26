@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nex10707.twa",
+        "sha256_cert_fingerprints": ["14:8B:83:41:3A:C9:CC:09:9B:63:ED:28:64:AD:F5:8A:7E:71:9C:47:60:08:77:96:AE:FD:32:CC:46:B9:9D:37"]
+      }
+    }]
